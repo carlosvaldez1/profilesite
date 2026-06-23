@@ -11,7 +11,7 @@ import { DATA } from "@/data/resume";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-function LogoImage({ src, alt }: { src: string; alt: string }) {
+function LogoImage({ src, alt }: { src?: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
